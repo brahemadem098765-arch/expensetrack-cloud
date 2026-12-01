@@ -1,0 +1,7 @@
+*.pem
+*.ppk
+.vagrant/
+*.box
+Thumbs.db
+.DS_Store
+.vscode/
